@@ -1,0 +1,1 @@
+console.table({name:"martins",surname:"folorunsho",age:"16-up",email:"amodu@gmail",address:"new road gbetu",state:"lagos",languege:"english",number:"08083634231",class:"out of school",sex:"MALE"});
